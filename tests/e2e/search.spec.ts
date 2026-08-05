@@ -94,6 +94,70 @@ test.describe("User Story 1 — search", () => {
     await expect(page.locator('.shortcut-entry[data-id="system-search"]')).toBeVisible();
   });
 
+  test("searching a bare modifier key name returns every shortcut that starts with it, case-insensitively (004 FR-001/FR-002/FR-004)", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    const input = page.getByLabel("Search for a command");
+    const status = page.locator("#search-status");
+
+    // A representative sample: Windows Ctrl-first shortcuts, plus Mac
+    // Control-key (⌃) shortcuts that are intentionally included too, since
+    // "ctrl" is already a recognized synonym for Mac's Control key.
+    const expectedIds = ["copy", "cut", "bold", "force-quit", "lock-screen"];
+
+    async function resultCount() {
+      const text = await status.textContent();
+      return text?.match(/^(\d+) result/)?.[1];
+    }
+
+    await input.fill("ctrl");
+    for (const id of expectedIds) {
+      await expect(page.locator(`.shortcut-entry[data-id="${id}"]`)).toBeVisible();
+    }
+    const lowercaseCount = await resultCount();
+    expect(lowercaseCount).toBeTruthy();
+
+    await input.fill("Ctrl");
+    for (const id of expectedIds) {
+      await expect(page.locator(`.shortcut-entry[data-id="${id}"]`)).toBeVisible();
+    }
+    expect(await resultCount()).toBe(lowercaseCount);
+
+    await input.fill("CTRL");
+    for (const id of expectedIds) {
+      await expect(page.locator(`.shortcut-entry[data-id="${id}"]`)).toBeVisible();
+    }
+    expect(await resultCount()).toBe(lowercaseCount);
+  });
+
+  test("searching other bare modifier names returns their matching shortcuts (004 FR-002)", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    const input = page.getByLabel("Search for a command");
+
+    await input.fill("win");
+    await expect(page.locator('.shortcut-entry[data-id="lock-screen"]')).toBeVisible();
+    await expect(page.locator('.shortcut-entry[data-id="system-search"]')).toBeVisible();
+
+    await input.fill("shift");
+    await expect(page.locator('.shortcut-entry[data-id="redo"]')).toBeVisible();
+
+    await input.fill("cmd");
+    await expect(page.locator('.shortcut-entry[data-id="quit-app"]')).toBeVisible();
+  });
+
+  test("searching an exact full combo still returns only that one action (004 FR-005 regression)", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    await page.getByLabel("Search for a command").fill("Ctrl+C");
+
+    await expect(page.locator('.shortcut-entry[data-id="copy"]')).toBeVisible();
+    await expect(page.locator("#search-status")).toContainText("1 result");
+  });
+
   test("clearing the search returns to the prompt state with no visible entries", async ({
     page,
   }) => {

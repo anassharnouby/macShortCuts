@@ -59,6 +59,7 @@ const categoryRecordsJson = JSON.stringify(categoryRecords).replace(/</g, "\\u00
     createCategorySearchIndex,
     createSearchIndex,
     createSuggestionIndex,
+    firstKeyVariants,
     normalizeCombo,
   } from "../lib/search-index";
   import type { CategorySearchRecord, SearchIndexRecord } from "../lib/types";
@@ -90,6 +91,9 @@ const categoryRecordsJson = JSON.stringify(categoryRecords).replace(/</g, "\\u00
 
   const entryEls = new Map<string, HTMLElement>();
   const shortcutLookup = new Map<string, Set<string>>();
+  // Maps a bare modifier-key name (e.g. "ctrl", "cmd") to every action whose
+  // Mac or Windows combo starts with it — spec 004's modifier-prefix search.
+  const modifierPrefixLookup = new Map<string, Set<string>>();
   document.querySelectorAll<HTMLElement>("#entry-list .shortcut-entry").forEach((el) => {
     const id = el.dataset.id;
     if (!id) return;
@@ -103,6 +107,10 @@ const categoryRecordsJson = JSON.stringify(categoryRecords).replace(/</g, "\\u00
       for (const variant of comboVariants(combo)) {
         if (!shortcutLookup.has(variant)) shortcutLookup.set(variant, new Set());
         shortcutLookup.get(variant)?.add(id);
+      }
+      for (const variant of firstKeyVariants(combo)) {
+        if (!modifierPrefixLookup.has(variant)) modifierPrefixLookup.set(variant, new Set());
+        modifierPrefixLookup.get(variant)?.add(id);
       }
     }
   });
@@ -134,13 +142,20 @@ const categoryRecordsJson = JSON.stringify(categoryRecords).replace(/</g, "\\u00
     // be suppressed by an unrelated action/shortcut match, or vice versa).
     const matchedIds = new Set<string>();
 
-    const exactIds = shortcutLookup.get(normalizeCombo(trimmed));
+    const normalizedQuery = normalizeCombo(trimmed);
+    const exactIds = shortcutLookup.get(normalizedQuery);
     if (exactIds && exactIds.size > 0) {
       exactIds.forEach((id) => matchedIds.add(id));
     } else {
       for (const hit of index.search(trimmed)) {
         matchedIds.add(hit.item.canonicalId);
       }
+    }
+
+    // A bare modifier name (no "+", so not a multi-key combo query) matches
+    // every shortcut that starts with it (spec 004 FR-001/FR-002/FR-005).
+    if (!normalizedQuery.includes("+")) {
+      modifierPrefixLookup.get(normalizedQuery)?.forEach((id) => matchedIds.add(id));
     }
 
     for (const hit of categoryIndex.search(trimmed)) {

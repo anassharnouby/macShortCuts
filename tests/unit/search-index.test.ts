@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { normalizeCombo, comboVariants } from "../../src/lib/search-index";
+import { normalizeCombo, comboVariants, firstKeyVariants } from "../../src/lib/search-index";
 
 describe("normalizeCombo separator equivalence (FR-001/FR-002)", () => {
   it("treats spaces, dashes, and plus signs as equivalent separators", () => {
@@ -22,5 +22,28 @@ describe("comboVariants covers space-separated queries against glyph combos", ()
     // A user typing "control cmd q" (spaces) should hit one of these variants
     // once their own query is passed through normalizeCombo.
     expect(variants).toContain(normalizeCombo("control+cmd+q"));
+  });
+});
+
+describe("firstKeyVariants (spec 004: modifier-key prefix search)", () => {
+  it("returns word/glyph variants of only the combo's first key", () => {
+    const variants = firstKeyVariants("⌘+C");
+    expect(variants).toContain("cmd");
+    expect(variants).toContain("command");
+    expect(variants).not.toContain("c");
+  });
+
+  it("handles a plain-word Windows combo", () => {
+    expect(firstKeyVariants("Ctrl+Shift+Esc")).toContain("ctrl");
+  });
+
+  it("handles a Mac Control-key combo via its ctrl/control synonyms", () => {
+    const variants = firstKeyVariants("⌃+⌘+Q");
+    expect(variants).toContain("control");
+    expect(variants).toContain("ctrl");
+  });
+
+  it("returns the whole normalized token for a single-key combo with no modifier", () => {
+    expect(firstKeyVariants("Delete")).toContain("delete");
   });
 });

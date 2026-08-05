@@ -89,3 +89,15 @@ export function comboVariants(combo: string): string[] {
   }
   return Array.from(new Set(variants));
 }
+
+/**
+ * Word/glyph variants of only a combo's first key (e.g. "⌘+C" → "cmd",
+ * "command"; "Ctrl+Shift+Esc" → "ctrl"). Used to match a bare modifier-name
+ * query like "ctrl" against every shortcut that starts with it (spec 004),
+ * without fuzzy-scoring full combo strings the way `comboVariants` does for
+ * exact-combo queries.
+ */
+export function firstKeyVariants(combo: string): string[] {
+  const firstKey = normalizeCombo(combo).split("+")[0];
+  return comboVariants(firstKey);
+}
