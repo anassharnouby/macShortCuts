@@ -3,7 +3,7 @@ import "../styles/global.css";
 
 interface Props {
   title: string;
-  activeNav?: "home" | "mac" | "windows";
+  activeNav?: "home" | "mac" | "windows" | "game";
   showHeaderSearch?: boolean;
 }
 
@@ -30,6 +30,7 @@ const { title, activeNav = "home", showHeaderSearch = true } = Astro.props;
           <a href="/windows/" aria-current={activeNav === "windows" ? "page" : undefined}
             >Windows repository</a
           >
+          <a href="/game/" aria-current={activeNav === "game" ? "page" : undefined}>Game</a>
           <a href="https://support.apple.com/en-us/102650" target="_blank" rel="noopener noreferrer"
             >App-specific shortcuts ↗</a
           >

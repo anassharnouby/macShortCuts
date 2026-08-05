@@ -1,0 +1,167 @@
+---
+import { getGameQuestions } from "../lib/game";
+
+const questions = getGameQuestions();
+const questionsJson = JSON.stringify(questions).replace(/</g, "\\u003c");
+---
+
+<div class="game" data-component="game-play">
+  <p class="game-score" id="game-score" aria-live="polite">Score: 0</p>
+  <div class="game-card">
+    <p class="game-instructions">Press the Mac shortcut for:</p>
+    <h2 class="game-question" id="game-question" data-canonical-id="">Loading…</h2>
+    <p class="game-feedback" id="game-feedback" aria-live="polite"></p>
+  </div>
+  <button type="button" class="game-new-btn" id="new-question-btn">New Question</button>
+  <p class="game-keyboard-note" id="game-keyboard-note" hidden>
+    This game needs a physical keyboard to play — try it on a laptop or desktop.
+  </p>
+</div>
+
+<script type="application/json" id="game-questions" set:html={questionsJson} />
+
+<script>
+  import { pickRandomQuestion, comboFromKeyEvent, isCorrectAnswer } from "../lib/game";
+  import type { GameQuestion } from "../lib/game";
+
+  const dataEl = document.getElementById("game-questions");
+  const questions: GameQuestion[] = dataEl ? JSON.parse(dataEl.textContent || "[]") : [];
+
+  const questionEl = document.getElementById("game-question");
+  const feedbackEl = document.getElementById("game-feedback");
+  const scoreEl = document.getElementById("game-score");
+  const newButton = document.getElementById("new-question-btn");
+  const keyboardNote = document.getElementById("game-keyboard-note");
+
+  let current: GameQuestion = pickRandomQuestion(questions);
+  let score = 0;
+
+  function renderQuestion() {
+    if (questionEl) {
+      questionEl.textContent = current.canonicalName;
+      questionEl.dataset.canonicalId = current.canonicalId;
+    }
+  }
+
+  function renderScore() {
+    if (scoreEl) scoreEl.textContent = `Score: ${score}`;
+  }
+
+  function nextQuestion() {
+    current = pickRandomQuestion(questions, current.canonicalId);
+    renderQuestion();
+  }
+
+  function celebrate() {
+    score += 1;
+    renderScore();
+    if (feedbackEl) {
+      const windowsText = current.windowsCombo
+        ? ` — that's ${current.windowsCombo} on Windows`
+        : "";
+      feedbackEl.textContent = `Correct! ${current.macCombo}${windowsText} 🎉`;
+      feedbackEl.dataset.state = "correct";
+    }
+    nextQuestion();
+  }
+
+  function tryAgain() {
+    if (feedbackEl) {
+      feedbackEl.textContent = "Not quite — try again!";
+      feedbackEl.dataset.state = "incorrect";
+    }
+  }
+
+  function handleKeydown(event: KeyboardEvent) {
+    const combo = comboFromKeyEvent(event);
+    if (combo === null) return;
+    event.preventDefault();
+
+    if (isCorrectAnswer(combo, current)) {
+      celebrate();
+    } else {
+      tryAgain();
+    }
+  }
+
+  document.addEventListener("keydown", handleKeydown);
+
+  newButton?.addEventListener("click", () => {
+    nextQuestion();
+    if (feedbackEl) {
+      feedbackEl.textContent = "";
+      feedbackEl.dataset.state = "";
+    }
+  });
+
+  // Touch devices have no physical keyboard, so keydown will simply never
+  // fire — surface an explanatory note instead of a silently broken game
+  // (research.md §4).
+  if (window.matchMedia?.("(pointer: coarse)").matches) {
+    keyboardNote?.removeAttribute("hidden");
+  }
+
+  renderQuestion();
+  renderScore();
+</script>
+
+<style>
+  .game {
+    max-width: 28rem;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .game-score {
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+
+  .game-card {
+    padding: 2rem 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--card-bg);
+    margin: 1rem 0;
+  }
+
+  .game-instructions {
+    color: var(--muted);
+    margin: 0 0 0.5rem;
+  }
+
+  .game-question {
+    margin: 0;
+    font-size: 1.75rem;
+  }
+
+  .game-feedback {
+    min-height: 1.5em;
+    margin: 1rem 0 0;
+    font-weight: 600;
+  }
+
+  .game-feedback[data-state="correct"] {
+    color: #1a7f37;
+  }
+
+  .game-feedback[data-state="incorrect"] {
+    color: #b42318;
+  }
+
+  .game-new-btn {
+    font: inherit;
+    padding: 0.5rem 1.25rem;
+    border-radius: 0.4rem;
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    color: var(--fg);
+    cursor: pointer;
+  }
+
+  .game-keyboard-note {
+    margin-top: 1rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
