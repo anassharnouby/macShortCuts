@@ -1,0 +1,33 @@
+---
+import ShortcutEntry from "./ShortcutEntry.astro";
+import type { PairedShortcut } from "../lib/types";
+
+interface Props {
+  entries: PairedShortcut[];
+}
+
+const { entries } = Astro.props;
+const common = entries.filter((entry) => entry.tier === "common");
+const advanced = entries.filter((entry) => entry.tier === "advanced");
+---
+
+{
+  common.length > 0 && (
+    <section>
+      <h2>Common Shortcuts</h2>
+      <ul class="entry-list">
+        {common.map((entry) => <ShortcutEntry entry={entry} />)}
+      </ul>
+    </section>
+  )
+}
+{
+  advanced.length > 0 && (
+    <section>
+      <h2>Advanced Shortcuts</h2>
+      <ul class="entry-list">
+        {advanced.map((entry) => <ShortcutEntry entry={entry} />)}
+      </ul>
+    </section>
+  )
+}

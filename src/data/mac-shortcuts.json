@@ -1,0 +1,663 @@
+[
+  {
+    "canonicalId": "copy",
+    "canonicalName": "Copy",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+C"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "copy text",
+      "duplicate selection"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "cut",
+    "canonicalName": "Cut",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+X"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "cut text"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "paste",
+    "canonicalName": "Paste",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+V"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "paste text"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "undo",
+    "canonicalName": "Undo",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+Z"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "undo last action"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "redo",
+    "canonicalName": "Redo",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⇧+⌘+Z"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "redo last action",
+      "undo the undo"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "select-all",
+    "canonicalName": "Select All",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+A"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "select everything"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "find",
+    "canonicalName": "Find",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+F"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "search in page",
+      "find in document"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "save",
+    "canonicalName": "Save",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+S"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "save document",
+      "save file"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "print",
+    "canonicalName": "Print",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+P"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "print document"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "save-as",
+    "canonicalName": "Save As",
+    "category": "text-editing",
+    "platform": "mac",
+    "shortcuts": [
+      "⇧+⌘+S"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "duplicate document",
+      "save a copy"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "bold",
+    "canonicalName": "Bold",
+    "category": "text-formatting",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+B"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "bold text",
+      "boldface"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "italic",
+    "canonicalName": "Italic",
+    "category": "text-formatting",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+I"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "italicize",
+      "italics"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "underline",
+    "canonicalName": "Underline",
+    "category": "text-formatting",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+U"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "underline text"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "paste-match-style",
+    "canonicalName": "Paste and Match Style",
+    "category": "text-formatting",
+    "platform": "mac",
+    "shortcuts": [
+      "⌥+⇧+⌘+V"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "paste without formatting",
+      "paste plain text"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "close-window",
+    "canonicalName": "Close Window",
+    "category": "window-management",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+W"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "close tab",
+      "close current window"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "quit-app",
+    "canonicalName": "Quit App",
+    "category": "window-management",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+Q"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "quit application",
+      "exit app"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "minimize-window",
+    "canonicalName": "Minimize Window",
+    "category": "window-management",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+M"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "minimize to dock"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "hide-app",
+    "canonicalName": "Hide App",
+    "category": "window-management",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+H"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "hide application",
+      "hide windows"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "switch-apps",
+    "canonicalName": "Switch Between Apps",
+    "category": "app-switching",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+Tab"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "app switcher",
+      "alt tab equivalent",
+      "task switcher"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "show-all-windows",
+    "canonicalName": "Show All Open Windows",
+    "category": "app-switching",
+    "platform": "mac",
+    "shortcuts": [
+      "⌃+▲"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "mission control",
+      "overview of windows"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "show-desktop",
+    "canonicalName": "Show Desktop",
+    "category": "app-switching",
+    "platform": "mac",
+    "shortcuts": [
+      "Fn+F11"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "reveal desktop",
+      "hide all windows"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "system-search",
+    "canonicalName": "System Search",
+    "category": "system",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+Space"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "spotlight",
+      "start search",
+      "windows search"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "lock-screen",
+    "canonicalName": "Lock Screen",
+    "category": "system",
+    "platform": "mac",
+    "shortcuts": [
+      "⌃+⌘+Q"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "lock computer",
+      "lock my mac"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "force-quit",
+    "canonicalName": "Force Quit an App",
+    "category": "system",
+    "platform": "mac",
+    "shortcuts": [
+      "⌥+⌘+⎋"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "force quit",
+      "kill frozen app",
+      "task manager equivalent"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "open-settings",
+    "canonicalName": "Open Settings",
+    "category": "system",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+,"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "preferences",
+      "open preferences"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "emoji-picker",
+    "canonicalName": "Emoji & Symbols Picker",
+    "category": "system",
+    "platform": "mac",
+    "shortcuts": [
+      "⌃+⌘+Space"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "character viewer",
+      "insert emoji"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "screenshot-selection",
+    "canonicalName": "Screenshot (Selected Area)",
+    "category": "screenshots",
+    "platform": "mac",
+    "shortcuts": [
+      "⇧+⌘+4"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "snip",
+      "snipping tool equivalent",
+      "capture selection"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "screenshot-fullscreen",
+    "canonicalName": "Screenshot (Full Screen)",
+    "category": "screenshots",
+    "platform": "mac",
+    "shortcuts": [
+      "⇧+⌘+3"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "capture whole screen",
+      "full screenshot"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "screen-recording",
+    "canonicalName": "Screen Recording",
+    "category": "screenshots",
+    "platform": "mac",
+    "shortcuts": [
+      "⇧+⌘+5"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "record screen",
+      "screenshot toolbar"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "new-folder",
+    "canonicalName": "New Folder",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "⇧+⌘+N"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "create folder",
+      "make new folder"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "get-info",
+    "canonicalName": "File Info / Properties",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+I"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "get info",
+      "file properties"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "move-to-trash",
+    "canonicalName": "Move to Trash",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+⌫"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "delete file",
+      "move to recycle bin"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "empty-trash",
+    "canonicalName": "Empty Trash",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "⇧+⌘+⌫"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "empty recycle bin"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "duplicate",
+    "canonicalName": "Duplicate File",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+D"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "copy file in place",
+      "make a copy"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "open-file-manager",
+    "canonicalName": "Open File Manager Window",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "⌘+N"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "new finder window",
+      "open finder"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "invert-colors",
+    "canonicalName": "Invert Colors",
+    "category": "accessibility",
+    "platform": "mac",
+    "shortcuts": [
+      "⌃+⌥+⌘+8"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "color inversion"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "contrast",
+    "canonicalName": "Increase/Decrease Contrast",
+    "category": "accessibility",
+    "platform": "mac",
+    "shortcuts": [
+      "⌃+⌥+⌘+,",
+      "⌃+⌥+⌘+."
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "display contrast"
+    ],
+    "tier": "advanced"
+  }
+]

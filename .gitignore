@@ -1,1 +1,27 @@
 .claude/settings.local.json
+
+# Node.js / npm
+node_modules/
+npm-debug.log*
+
+# Astro
+dist/
+.astro/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

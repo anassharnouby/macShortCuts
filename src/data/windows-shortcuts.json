@@ -1,0 +1,687 @@
+[
+  {
+    "canonicalId": "copy",
+    "canonicalName": "Copy",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+C"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "copy text",
+      "duplicate selection"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "cut",
+    "canonicalName": "Cut",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+X"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "cut text"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "paste",
+    "canonicalName": "Paste",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+V"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "paste text"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "undo",
+    "canonicalName": "Undo",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Z"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "undo last action"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "redo",
+    "canonicalName": "Redo",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Y"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "redo last action",
+      "undo the undo"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "select-all",
+    "canonicalName": "Select All",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+A"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "select everything"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "find",
+    "canonicalName": "Find",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+F"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "search in page",
+      "find in document"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "save",
+    "canonicalName": "Save",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+S"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "save document",
+      "save file"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "print",
+    "canonicalName": "Print",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+P"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "print document"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "save-as",
+    "canonicalName": "Save As",
+    "category": "text-editing",
+    "platform": "windows",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "duplicate document",
+      "save a copy"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "bold",
+    "canonicalName": "Bold",
+    "category": "text-formatting",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+B"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "bold text",
+      "boldface"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "italic",
+    "canonicalName": "Italic",
+    "category": "text-formatting",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+I"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "italicize",
+      "italics"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "underline",
+    "canonicalName": "Underline",
+    "category": "text-formatting",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+U"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "underline text"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "paste-match-style",
+    "canonicalName": "Paste and Match Style",
+    "category": "text-formatting",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Shift+V"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "paste without formatting",
+      "paste as plain text"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "close-window",
+    "canonicalName": "Close Window",
+    "category": "window-management",
+    "platform": "windows",
+    "shortcuts": [
+      "Alt+F4"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "close tab",
+      "close current window"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "quit-app",
+    "canonicalName": "Quit App",
+    "category": "window-management",
+    "platform": "windows",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "quit application",
+      "exit app"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "minimize-window",
+    "canonicalName": "Minimize Window",
+    "category": "window-management",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+Down"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "minimize to taskbar"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "hide-app",
+    "canonicalName": "Hide App",
+    "category": "window-management",
+    "platform": "windows",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "hide application",
+      "hide windows"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "switch-apps",
+    "canonicalName": "Switch Between Apps",
+    "category": "app-switching",
+    "platform": "windows",
+    "shortcuts": [
+      "Alt+Tab"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "app switcher",
+      "task switcher"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "show-all-windows",
+    "canonicalName": "Show All Open Windows",
+    "category": "app-switching",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+Tab"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "task view",
+      "overview of windows"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "show-desktop",
+    "canonicalName": "Show Desktop",
+    "category": "app-switching",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+D"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "reveal desktop",
+      "minimize all windows"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "system-search",
+    "canonicalName": "System Search",
+    "category": "system",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+S"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "spotlight",
+      "start search",
+      "windows search"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "lock-screen",
+    "canonicalName": "Lock Screen",
+    "category": "system",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+L"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "lock computer",
+      "lock my pc"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "force-quit",
+    "canonicalName": "Force Quit an App",
+    "category": "system",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Shift+Esc"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "task manager",
+      "kill frozen app",
+      "force quit"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "open-settings",
+    "canonicalName": "Open Settings",
+    "category": "system",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+I"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "open settings",
+      "control panel"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "emoji-picker",
+    "canonicalName": "Emoji & Symbols Picker",
+    "category": "system",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+.",
+      "Win+;"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "emoji panel",
+      "insert emoji"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "screenshot-selection",
+    "canonicalName": "Screenshot (Selected Area)",
+    "category": "screenshots",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+Shift+S"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "snip",
+      "snipping tool",
+      "capture selection"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "screenshot-fullscreen",
+    "canonicalName": "Screenshot (Full Screen)",
+    "category": "screenshots",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+PrtScn"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "capture whole screen",
+      "full screenshot"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "screen-recording",
+    "canonicalName": "Screen Recording",
+    "category": "screenshots",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+Shift+R"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "record screen",
+      "snipping tool recording"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "new-folder",
+    "canonicalName": "New Folder",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Shift+N"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "create folder",
+      "make new folder"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "get-info",
+    "canonicalName": "File Info / Properties",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [
+      "Alt+Enter"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "properties",
+      "file info"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "move-to-trash",
+    "canonicalName": "Move to Trash",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [
+      "Delete"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "delete file",
+      "move to recycle bin"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "empty-trash",
+    "canonicalName": "Empty Trash",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "empty recycle bin"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "duplicate",
+    "canonicalName": "Duplicate File",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "copy file in place",
+      "make a copy"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "open-file-manager",
+    "canonicalName": "Open File Manager Window",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+E"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "open file explorer",
+      "my computer"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "invert-colors",
+    "canonicalName": "Invert Colors",
+    "category": "accessibility",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+Ctrl+C"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "color filters"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "contrast",
+    "canonicalName": "Increase/Decrease Contrast",
+    "category": "accessibility",
+    "platform": "windows",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "display contrast"
+    ],
+    "tier": "advanced"
+  }
+]

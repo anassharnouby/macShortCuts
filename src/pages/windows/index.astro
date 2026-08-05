@@ -1,0 +1,13 @@
+---
+import Layout from "../../components/Layout.astro";
+import CategoryList from "../../components/CategoryList.astro";
+import { getAllCategories } from "../../lib/repository";
+
+const categories = getAllCategories();
+---
+
+<Layout title="Windows Shortcuts — Browse by Category" activeNav="windows">
+  <h1>Windows Shortcuts</h1>
+  <p>Browse the Windows repository by category. Every entry shows the matching Mac shortcut too.</p>
+  <CategoryList categories={categories} basePath="/windows" />
+</Layout>

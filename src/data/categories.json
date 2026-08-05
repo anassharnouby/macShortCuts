@@ -1,0 +1,42 @@
+[
+  {
+    "id": "text-editing",
+    "name": "Text Editing & Documents",
+    "description": "Copying, undoing, finding, saving, and printing"
+  },
+  {
+    "id": "text-formatting",
+    "name": "Text Formatting",
+    "description": "Bold, italic, underline, and paste without formatting"
+  },
+  {
+    "id": "window-management",
+    "name": "Window Management",
+    "description": "Closing, minimizing, hiding, and quitting"
+  },
+  {
+    "id": "app-switching",
+    "name": "App & Desktop Switching",
+    "description": "Moving between apps, windows, and the desktop"
+  },
+  {
+    "id": "system",
+    "name": "System",
+    "description": "Search, settings, force quit, locking, and emoji"
+  },
+  {
+    "id": "screenshots",
+    "name": "Screenshots",
+    "description": "Capturing and recording your screen"
+  },
+  {
+    "id": "finder-files",
+    "name": "Files & Finder",
+    "description": "New folders, file info, trash, and the file manager"
+  },
+  {
+    "id": "accessibility",
+    "name": "Accessibility",
+    "description": "Color and contrast adjustments"
+  }
+]

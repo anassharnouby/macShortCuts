@@ -1,0 +1,25 @@
+---
+import type { CategoryData } from "../lib/types";
+
+interface Props {
+  categories: CategoryData[];
+  basePath: string;
+}
+
+const { categories, basePath } = Astro.props;
+---
+
+<ul class="category-grid">
+  {
+    categories.map((category) => (
+      <li>
+        <a class="category-card" href={`${basePath}/${category.id}/`}>
+          <div class="category-card__name">{category.name}</div>
+          {category.description && (
+            <div class="category-card__description">{category.description}</div>
+          )}
+        </a>
+      </li>
+    ))
+  }
+</ul>

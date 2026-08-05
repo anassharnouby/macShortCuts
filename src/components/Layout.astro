@@ -1,0 +1,69 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  activeNav?: "home" | "mac" | "windows";
+  showHeaderSearch?: boolean;
+}
+
+const { title, activeNav = "home", showHeaderSearch = true } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta
+      name="description"
+      content="Look up any command and see its Mac and Windows keyboard shortcut side by side."
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__row">
+        <a class="site-title" href="/">Mac ⌘ Windows Shortcuts</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="/mac/" aria-current={activeNav === "mac" ? "page" : undefined}>Mac repository</a>
+          <a href="/windows/" aria-current={activeNav === "windows" ? "page" : undefined}
+            >Windows repository</a
+          >
+          <a href="https://support.apple.com/en-us/102650" target="_blank" rel="noopener noreferrer"
+            >App-specific shortcuts ↗</a
+          >
+        </nav>
+        {
+          showHeaderSearch && (
+            <form class="search-form" action="/" method="get" role="search">
+              <label class="visually-hidden" for="header-search-input">
+                Search for a command
+              </label>
+              <input
+                id="header-search-input"
+                class="search-input"
+                type="search"
+                name="q"
+                placeholder="Search a command…"
+                autocomplete="off"
+              />
+            </form>
+          )
+        }
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-header" style="border-top:1px solid var(--border); border-bottom:none; margin-top:2rem;">
+      <div class="site-header__row" style="font-size:0.85rem; color:var(--muted);">
+        <span
+          ><span class="kbd">⌘</span> Command · <span class="kbd">⌥</span> Option · <span class="kbd"
+            >⇧</span
+          > Shift · <span class="kbd">⌃</span> Control</span
+        >
+      </div>
+    </footer>
+  </body>
+</html>

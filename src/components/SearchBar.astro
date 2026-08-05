@@ -1,0 +1,227 @@
+---
+import ShortcutEntry from "./ShortcutEntry.astro";
+import { getAllCategories } from "../lib/repository";
+import type { CategorySearchRecord, PairedShortcut, SearchIndexRecord } from "../lib/types";
+
+interface Props {
+  entries: PairedShortcut[];
+}
+
+const { entries } = Astro.props;
+
+const searchRecords: SearchIndexRecord[] = entries.map((entry) => ({
+  canonicalId: entry.canonicalId,
+  canonicalName: entry.canonicalName,
+  category: entry.category,
+  aliases: [...entry.mac.aliases, ...entry.windows.aliases],
+}));
+
+const categoryRecords: CategorySearchRecord[] = getAllCategories().map((category) => ({
+  id: category.id,
+  name: category.name,
+  description: category.description ?? "",
+}));
+
+const searchRecordsJson = JSON.stringify(searchRecords).replace(/</g, "\\u003c");
+const categoryRecordsJson = JSON.stringify(categoryRecords).replace(/</g, "\\u003c");
+---
+
+<div class="search-bar" data-component="search-bar">
+  <form class="search-form" id="site-search-form" role="search">
+    <label class="visually-hidden" for="site-search-input">Search for a command</label>
+    <input
+      id="site-search-input"
+      class="search-input"
+      type="search"
+      name="q"
+      placeholder='Search any command — try "Ctrl+C" or "screenshot"'
+      autocomplete="off"
+    />
+  </form>
+  <p class="search-status" id="search-status" aria-live="polite">
+    Type a command, action, or shortcut to see the Mac and Windows equivalents.
+  </p>
+  <div class="no-results" id="no-results">
+    <p>No exact match. Did you mean:</p>
+    <ul id="suggestions-list"></ul>
+  </div>
+  <ul class="entry-list" id="entry-list">
+    {entries.map((entry) => <ShortcutEntry entry={entry} initiallyHidden={true} />)}
+  </ul>
+</div>
+
+<script type="application/json" id="search-records" set:html={searchRecordsJson} />
+<script type="application/json" id="category-records" set:html={categoryRecordsJson} />
+
+<script>
+  import {
+    comboVariants,
+    createCategorySearchIndex,
+    createSearchIndex,
+    createSuggestionIndex,
+    normalizeCombo,
+  } from "../lib/search-index";
+  import type { CategorySearchRecord, SearchIndexRecord } from "../lib/types";
+
+  const dataEl = document.getElementById("search-records");
+  const records: SearchIndexRecord[] = dataEl ? JSON.parse(dataEl.textContent || "[]") : [];
+
+  const categoryDataEl = document.getElementById("category-records");
+  const categoryRecords: CategorySearchRecord[] = categoryDataEl
+    ? JSON.parse(categoryDataEl.textContent || "[]")
+    : [];
+
+  const index = createSearchIndex(records);
+  const suggestionIndex = createSuggestionIndex(records);
+  const categoryIndex = createCategorySearchIndex(categoryRecords);
+
+  // Every action's own category, so a category-name match can pull in every
+  // shortcut that belongs to it (spec FR-003/FR-004).
+  const categoryToIds = new Map<string, Set<string>>();
+  for (const record of records) {
+    if (!categoryToIds.has(record.category)) categoryToIds.set(record.category, new Set());
+    categoryToIds.get(record.category)?.add(record.canonicalId);
+  }
+
+  const input = document.getElementById("site-search-input") as HTMLInputElement | null;
+  const status = document.getElementById("search-status");
+  const noResults = document.getElementById("no-results") as HTMLElement | null;
+  const suggestionsList = document.getElementById("suggestions-list");
+
+  const entryEls = new Map<string, HTMLElement>();
+  const shortcutLookup = new Map<string, Set<string>>();
+  document.querySelectorAll<HTMLElement>("#entry-list .shortcut-entry").forEach((el) => {
+    const id = el.dataset.id;
+    if (!id) return;
+    entryEls.set(id, el);
+
+    const combos: string[] = [
+      ...JSON.parse(el.dataset.macShortcuts || "[]"),
+      ...JSON.parse(el.dataset.windowsShortcuts || "[]"),
+    ];
+    for (const combo of combos) {
+      for (const variant of comboVariants(combo)) {
+        if (!shortcutLookup.has(variant)) shortcutLookup.set(variant, new Set());
+        shortcutLookup.get(variant)?.add(id);
+      }
+    }
+  });
+
+  function setAllHidden(hidden: boolean) {
+    entryEls.forEach((el) => {
+      if (hidden) el.setAttribute("hidden", "");
+      else el.removeAttribute("hidden");
+    });
+  }
+
+  function runSearch(query: string) {
+    const trimmed = query.trim();
+
+    if (!trimmed) {
+      setAllHidden(true);
+      if (noResults) noResults.dataset.visible = "false";
+      if (status) {
+        status.textContent =
+          "Type a command, action, or shortcut to see the Mac and Windows equivalents.";
+      }
+      return;
+    }
+
+    // Exact shortcut lookup takes priority over fuzzy action matching: typing
+    // a literal combo like "Ctrl+C" or "cmd+c" should return only that
+    // action, not fuzzy neighbors. Category matches are unioned in
+    // separately below regardless (spec FR-005 — a category match must not
+    // be suppressed by an unrelated action/shortcut match, or vice versa).
+    const matchedIds = new Set<string>();
+
+    const exactIds = shortcutLookup.get(normalizeCombo(trimmed));
+    if (exactIds && exactIds.size > 0) {
+      exactIds.forEach((id) => matchedIds.add(id));
+    } else {
+      for (const hit of index.search(trimmed)) {
+        matchedIds.add(hit.item.canonicalId);
+      }
+    }
+
+    for (const hit of categoryIndex.search(trimmed)) {
+      categoryToIds.get(hit.item.id)?.forEach((id) => matchedIds.add(id));
+    }
+
+    if (matchedIds.size > 0) {
+      entryEls.forEach((el, id) => {
+        if (matchedIds.has(id)) el.removeAttribute("hidden");
+        else el.setAttribute("hidden", "");
+      });
+      if (noResults) noResults.dataset.visible = "false";
+      if (status) {
+        status.textContent = `${matchedIds.size} result${matchedIds.size === 1 ? "" : "s"} for "${trimmed}"`;
+      }
+      return;
+    }
+
+    setAllHidden(true);
+    if (status) status.textContent = `No results for "${trimmed}".`;
+
+    const suggestions = suggestionIndex.search(trimmed).slice(0, 5);
+    if (noResults) noResults.dataset.visible = "true";
+    if (suggestionsList) {
+      suggestionsList.innerHTML = "";
+      if (suggestions.length === 0) {
+        const li = document.createElement("li");
+        li.textContent = "No suggestions found — try a different term.";
+        suggestionsList.appendChild(li);
+      } else {
+        for (const hit of suggestions) {
+          const li = document.createElement("li");
+          const button = document.createElement("button");
+          button.type = "button";
+          button.textContent = hit.item.canonicalName;
+          button.addEventListener("click", () => {
+            if (input) {
+              input.value = hit.item.canonicalName;
+              runSearch(hit.item.canonicalName);
+              input.focus();
+            }
+          });
+          li.appendChild(button);
+          suggestionsList.appendChild(li);
+        }
+      }
+    }
+  }
+
+  input?.addEventListener("input", () => runSearch(input.value));
+
+  document.getElementById("site-search-form")?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    runSearch(input?.value ?? "");
+  });
+
+  // A search submitted from the header on any other page lands here via ?q=...
+  const params = new URLSearchParams(window.location.search);
+  const initialQuery = params.get("q");
+  if (initialQuery && input) {
+    input.value = initialQuery;
+    runSearch(initialQuery);
+  }
+</script>
+
+<style>
+  #suggestions-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  #suggestions-list button {
+    font: inherit;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    color: var(--fg);
+    cursor: pointer;
+  }
+</style>

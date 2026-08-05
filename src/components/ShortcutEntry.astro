@@ -1,0 +1,71 @@
+---
+import type { PairedShortcut, ShortcutEntryData } from "../lib/types";
+
+interface Props {
+  entry: PairedShortcut;
+  initiallyHidden?: boolean;
+}
+
+const { entry, initiallyHidden = false } = Astro.props;
+
+const GLYPH_NAMES: Record<string, string> = {
+  "⌘": "Command",
+  "⌥": "Option",
+  "⇧": "Shift",
+  "⌃": "Control",
+  "⏎": "Return",
+  "⌫": "Delete",
+  "⎋": "Escape",
+};
+
+function parseCombo(combo: string): string[] {
+  return combo.split("+");
+}
+
+function platformLabel(platform: ShortcutEntryData["platform"]): string {
+  return platform === "mac" ? "Mac" : "Windows";
+}
+---
+
+<li
+  class="shortcut-entry"
+  data-id={entry.canonicalId}
+  data-name={entry.canonicalName}
+  data-mac-shortcuts={JSON.stringify(entry.mac.shortcuts)}
+  data-windows-shortcuts={JSON.stringify(entry.windows.shortcuts)}
+  hidden={initiallyHidden ? true : undefined}
+>
+  <div class="shortcut-entry__name">{entry.canonicalName}</div>
+  <div class="shortcut-entry__platforms">
+    {
+      [entry.mac, entry.windows].map((side) => (
+        <div>
+          <div class="shortcut-entry__platform-label">{platformLabel(side.platform)}</div>
+          {side.noEquivalent ? (
+            <span class="shortcut-entry__no-equivalent">No direct equivalent</span>
+          ) : (
+            <span class="shortcut-combo">
+              {side.shortcuts.map((combo) => (
+                <span class="shortcut-combo">
+                  {parseCombo(combo).map((key) =>
+                    GLYPH_NAMES[key] ? (
+                      <kbd class="kbd">
+                        <span aria-hidden="true">{key}</span>
+                        <span class="visually-hidden">{GLYPH_NAMES[key]}</span>
+                      </kbd>
+                    ) : (
+                      <kbd class="kbd">{key}</kbd>
+                    ),
+                  )}
+                </span>
+              ))}
+            </span>
+          )}
+        </div>
+      ))
+    }
+  </div>
+  <div class="shortcut-entry__meta">
+    Mac: {entry.mac.osVersions.join(", ")} · Windows: {entry.windows.osVersions.join(", ")}
+  </div>
+</li>
