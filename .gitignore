@@ -1,4 +1,7 @@
-.claude/settings.local.json
+# Spec Kit / Claude tooling (internal development scaffolding, not part of
+# the deployed site) — kept locally, not tracked or shown in the public repo
+.claude/
+.specify/
 
 # Node.js / npm
 node_modules/
