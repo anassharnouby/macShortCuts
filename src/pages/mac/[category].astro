@@ -2,6 +2,7 @@
 import Layout from "../../components/Layout.astro";
 import TieredEntryList from "../../components/TieredEntryList.astro";
 import { getAllCategories, getCategory, getPairedByCategory } from "../../lib/repository";
+import { withBase } from "../../lib/url";
 
 export function getStaticPaths() {
   return getAllCategories().map((category) => ({
@@ -15,7 +16,7 @@ const entries = getPairedByCategory(categoryId);
 ---
 
 <Layout title={`Mac Shortcuts — ${category?.name}`} activeNav="mac">
-  <p class="breadcrumbs"><a href="/mac/">Mac repository</a> / {category?.name}</p>
+  <p class="breadcrumbs"><a href={withBase("/mac/")}>Mac repository</a> / {category?.name}</p>
   <h1>{category?.name}</h1>
   {category?.description && <p>{category.description}</p>}
   <TieredEntryList entries={entries} />

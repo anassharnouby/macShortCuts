@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { withBase } from "../lib/url";
 
 interface Props {
   title: string;
@@ -24,20 +25,22 @@ const { title, activeNav = "home", showHeaderSearch = true } = Astro.props;
   <body>
     <header class="site-header">
       <div class="site-header__row">
-        <a class="site-title" href="/">Mac ⌘ Windows Shortcuts</a>
+        <a class="site-title" href={withBase("/")}>Mac ⌘ Windows Shortcuts</a>
         <nav class="site-nav" aria-label="Primary">
-          <a href="/mac/" aria-current={activeNav === "mac" ? "page" : undefined}>Mac repository</a>
-          <a href="/windows/" aria-current={activeNav === "windows" ? "page" : undefined}
+          <a href={withBase("/mac/")} aria-current={activeNav === "mac" ? "page" : undefined}
+            >Mac repository</a
+          >
+          <a href={withBase("/windows/")} aria-current={activeNav === "windows" ? "page" : undefined}
             >Windows repository</a
           >
-          <a href="/game/" aria-current={activeNav === "game" ? "page" : undefined}>Game</a>
+          <a href={withBase("/game/")} aria-current={activeNav === "game" ? "page" : undefined}>Game</a>
           <a href="https://support.apple.com/en-us/102650" target="_blank" rel="noopener noreferrer"
             >App-specific shortcuts ↗</a
           >
         </nav>
         {
           showHeaderSearch && (
-            <form class="search-form" action="/" method="get" role="search">
+            <form class="search-form" action={withBase("/")} method="get" role="search">
               <label class="visually-hidden" for="header-search-input">
                 Search for a command
               </label>

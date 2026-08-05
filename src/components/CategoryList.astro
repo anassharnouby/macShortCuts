@@ -1,5 +1,6 @@
 ---
 import type { CategoryData } from "../lib/types";
+import { withBase } from "../lib/url";
 
 interface Props {
   categories: CategoryData[];
@@ -13,7 +14,7 @@ const { categories, basePath } = Astro.props;
   {
     categories.map((category) => (
       <li>
-        <a class="category-card" href={`${basePath}/${category.id}/`}>
+        <a class="category-card" href={withBase(`${basePath}/${category.id}/`)}>
           <div class="category-card__name">{category.name}</div>
           {category.description && (
             <div class="category-card__description">{category.description}</div>

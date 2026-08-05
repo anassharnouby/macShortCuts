@@ -6,6 +6,7 @@ npm-debug.log*
 
 # Astro
 dist/
+dist-github-pages/
 .astro/
 
 # Playwright

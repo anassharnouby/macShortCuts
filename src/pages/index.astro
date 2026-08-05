@@ -2,6 +2,7 @@
 import Layout from "../components/Layout.astro";
 import SearchBar from "../components/SearchBar.astro";
 import { getAllPaired } from "../lib/repository";
+import { withBase } from "../lib/url";
 
 const entries = getAllPaired();
 ---
@@ -10,8 +11,8 @@ const entries = getAllPaired();
   <h1>Find any command's Mac and Windows shortcut</h1>
   <p>
     New to Mac? Type what you'd press on Windows — or what you're trying to do — and see
-    both shortcuts side by side. Or <a href="/mac/">browse the Mac repository</a> or{" "}
-    <a href="/windows/">browse the Windows repository</a> by category.
+    both shortcuts side by side. Or <a href={withBase("/mac/")}>browse the Mac repository</a> or{" "}
+    <a href={withBase("/windows/")}>browse the Windows repository</a> by category.
   </p>
   <SearchBar entries={entries} />
 </Layout>

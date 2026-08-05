@@ -58,7 +58,7 @@ const questionsJson = JSON.stringify(questions).replace(/</g, "\\u003c");
     if (feedbackEl) {
       const windowsText = current.windowsCombo
         ? ` — that's ${current.windowsCombo} on Windows`
-        : "";
+        : " (no direct Windows equivalent)";
       feedbackEl.textContent = `Correct! ${current.macCombo}${windowsText} 🎉`;
       feedbackEl.dataset.state = "correct";
     }

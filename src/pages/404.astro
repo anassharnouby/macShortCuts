@@ -1,0 +1,13 @@
+---
+import Layout from "../components/Layout.astro";
+import { withBase } from "../lib/url";
+---
+
+<Layout title="Page Not Found — Mac & Windows Shortcuts" activeNav="home">
+  <h1>Page not found</h1>
+  <p>
+    That page doesn't exist. Try <a href={withBase("/")}>searching from the homepage</a>,
+    or browse the <a href={withBase("/mac/")}>Mac repository</a> or{" "}
+    <a href={withBase("/windows/")}>Windows repository</a> by category.
+  </p>
+</Layout>
