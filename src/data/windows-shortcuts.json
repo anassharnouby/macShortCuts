@@ -440,7 +440,8 @@
     "aliases": [
       "task manager",
       "kill frozen app",
-      "force quit"
+      "force quit",
+      "ctrl alt delete"
     ],
     "tier": "common"
   },
@@ -683,5 +684,502 @@
       "display contrast"
     ],
     "tier": "advanced"
+  },
+  {
+    "canonicalId": "line-start",
+    "canonicalName": "Move to Start of Line",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Home"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "home key",
+      "beginning of line",
+      "jump to start of line"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "line-end",
+    "canonicalName": "Move to End of Line",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "End"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "end key",
+      "jump to end of line"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "doc-start",
+    "canonicalName": "Move to Start of Document",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Home"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "top of document",
+      "beginning of document",
+      "scroll to top"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "doc-end",
+    "canonicalName": "Move to End of Document",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+End"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "bottom of document",
+      "end of document",
+      "scroll to bottom"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "word-left",
+    "canonicalName": "Move One Word Left",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Left"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "jump word left",
+      "previous word"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "word-right",
+    "canonicalName": "Move One Word Right",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Right"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "jump word right",
+      "next word"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "select-to-line-start",
+    "canonicalName": "Select to Start of Line",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Shift+Home"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "select to beginning of line"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-to-line-end",
+    "canonicalName": "Select to End of Line",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Shift+End"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "select to end of line"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-to-doc-start",
+    "canonicalName": "Select to Start of Document",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Shift+Home"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "select to top of document"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-to-doc-end",
+    "canonicalName": "Select to End of Document",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Shift+End"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "select to bottom of document"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-word-left",
+    "canonicalName": "Select Word to the Left",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Shift+Left"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "extend selection left",
+      "select previous word"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-word-right",
+    "canonicalName": "Select Word to the Right",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Shift+Right"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "extend selection right",
+      "select next word"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "forward-delete",
+    "canonicalName": "Forward Delete (Erase Character Ahead of Cursor)",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Delete"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "delete key",
+      "delete forward",
+      "del key",
+      "forward delete"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "delete-word-left",
+    "canonicalName": "Delete Word to the Left",
+    "category": "text-navigation",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Backspace"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "delete previous word"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "next-desktop",
+    "canonicalName": "Switch to Next Desktop",
+    "category": "virtual-desktops",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Win+Right"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "next virtual desktop",
+      "next space",
+      "switch space"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "previous-desktop",
+    "canonicalName": "Switch to Previous Desktop",
+    "category": "virtual-desktops",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Win+Left"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "previous virtual desktop",
+      "previous space"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "new-desktop",
+    "canonicalName": "Create New Desktop",
+    "category": "virtual-desktops",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+Win+D"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "add virtual desktop",
+      "new space"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "zoom-in-screen",
+    "canonicalName": "Zoom In (Screen Magnifier)",
+    "category": "accessibility",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+="
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "magnify screen",
+      "increase zoom",
+      "screen zoom in"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "zoom-out-screen",
+    "canonicalName": "Zoom Out (Screen Magnifier)",
+    "category": "accessibility",
+    "platform": "windows",
+    "shortcuts": [
+      "Win+-"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "decrease zoom",
+      "screen zoom out"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "rename-file",
+    "canonicalName": "Rename Selected File",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [
+      "F2"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "rename item",
+      "F2 rename",
+      "enter to rename"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "open-item",
+    "canonicalName": "Open Selected File or Folder",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [
+      "Enter"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "open selected item",
+      "open file"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "quick-look",
+    "canonicalName": "Preview File (Quick Look)",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "preview file",
+      "spacebar preview",
+      "quick look"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "go-to-folder",
+    "canonicalName": "Go to Folder by Path",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [
+      "Alt+D"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "type a path",
+      "address bar",
+      "navigate by path"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "paste-and-move",
+    "canonicalName": "Move File (Cut and Paste)",
+    "category": "finder-files",
+    "platform": "windows",
+    "shortcuts": [
+      "Ctrl+X"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "cut and paste file",
+      "move file",
+      "cut file"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "cycle-app-windows",
+    "canonicalName": "Cycle Through Windows of the Same App",
+    "category": "app-switching",
+    "platform": "windows",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "switch window same app",
+      "next window same app"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "secondary-click",
+    "canonicalName": "Right-Click (Secondary Click)",
+    "category": "system",
+    "platform": "windows",
+    "shortcuts": [
+      "Shift+F10"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "aliases": [
+      "right click",
+      "context menu",
+      "secondary click without mouse"
+    ],
+    "tier": "common"
   }
 ]

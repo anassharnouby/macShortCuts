@@ -5,7 +5,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⌘+C"
+      "\u2318+C"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -23,7 +23,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⌘+X"
+      "\u2318+X"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -40,7 +40,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⌘+V"
+      "\u2318+V"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -57,7 +57,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⌘+Z"
+      "\u2318+Z"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -74,7 +74,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⇧+⌘+Z"
+      "\u21e7+\u2318+Z"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -92,7 +92,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⌘+A"
+      "\u2318+A"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -109,7 +109,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⌘+F"
+      "\u2318+F"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -127,7 +127,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⌘+S"
+      "\u2318+S"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -145,7 +145,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⌘+P"
+      "\u2318+P"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -162,7 +162,7 @@
     "category": "text-editing",
     "platform": "mac",
     "shortcuts": [
-      "⇧+⌘+S"
+      "\u21e7+\u2318+S"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -180,7 +180,7 @@
     "category": "text-formatting",
     "platform": "mac",
     "shortcuts": [
-      "⌘+B"
+      "\u2318+B"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -198,7 +198,7 @@
     "category": "text-formatting",
     "platform": "mac",
     "shortcuts": [
-      "⌘+I"
+      "\u2318+I"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -216,7 +216,7 @@
     "category": "text-formatting",
     "platform": "mac",
     "shortcuts": [
-      "⌘+U"
+      "\u2318+U"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -233,7 +233,7 @@
     "category": "text-formatting",
     "platform": "mac",
     "shortcuts": [
-      "⌥+⇧+⌘+V"
+      "\u2325+\u21e7+\u2318+V"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -251,7 +251,7 @@
     "category": "window-management",
     "platform": "mac",
     "shortcuts": [
-      "⌘+W"
+      "\u2318+W"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -269,7 +269,7 @@
     "category": "window-management",
     "platform": "mac",
     "shortcuts": [
-      "⌘+Q"
+      "\u2318+Q"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -287,7 +287,7 @@
     "category": "window-management",
     "platform": "mac",
     "shortcuts": [
-      "⌘+M"
+      "\u2318+M"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -304,7 +304,7 @@
     "category": "window-management",
     "platform": "mac",
     "shortcuts": [
-      "⌘+H"
+      "\u2318+H"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -322,7 +322,7 @@
     "category": "app-switching",
     "platform": "mac",
     "shortcuts": [
-      "⌘+Tab"
+      "\u2318+Tab"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -341,7 +341,7 @@
     "category": "app-switching",
     "platform": "mac",
     "shortcuts": [
-      "⌃+▲"
+      "\u2303+\u25b2"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -377,7 +377,7 @@
     "category": "system",
     "platform": "mac",
     "shortcuts": [
-      "⌘+Space"
+      "\u2318+Space"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -396,7 +396,7 @@
     "category": "system",
     "platform": "mac",
     "shortcuts": [
-      "⌃+⌘+Q"
+      "\u2303+\u2318+Q"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -414,7 +414,7 @@
     "category": "system",
     "platform": "mac",
     "shortcuts": [
-      "⌥+⌘+⎋"
+      "\u2325+\u2318+\u238b"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -433,7 +433,7 @@
     "category": "system",
     "platform": "mac",
     "shortcuts": [
-      "⌘+,"
+      "\u2318+,"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -451,7 +451,7 @@
     "category": "system",
     "platform": "mac",
     "shortcuts": [
-      "⌃+⌘+Space"
+      "\u2303+\u2318+Space"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -469,7 +469,7 @@
     "category": "screenshots",
     "platform": "mac",
     "shortcuts": [
-      "⇧+⌘+4"
+      "\u21e7+\u2318+4"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -488,7 +488,7 @@
     "category": "screenshots",
     "platform": "mac",
     "shortcuts": [
-      "⇧+⌘+3"
+      "\u21e7+\u2318+3"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -506,7 +506,7 @@
     "category": "screenshots",
     "platform": "mac",
     "shortcuts": [
-      "⇧+⌘+5"
+      "\u21e7+\u2318+5"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -524,7 +524,7 @@
     "category": "finder-files",
     "platform": "mac",
     "shortcuts": [
-      "⇧+⌘+N"
+      "\u21e7+\u2318+N"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -542,7 +542,7 @@
     "category": "finder-files",
     "platform": "mac",
     "shortcuts": [
-      "⌘+I"
+      "\u2318+I"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -560,7 +560,7 @@
     "category": "finder-files",
     "platform": "mac",
     "shortcuts": [
-      "⌘+⌫"
+      "\u2318+\u232b"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -578,7 +578,7 @@
     "category": "finder-files",
     "platform": "mac",
     "shortcuts": [
-      "⇧+⌘+⌫"
+      "\u21e7+\u2318+\u232b"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -595,7 +595,7 @@
     "category": "finder-files",
     "platform": "mac",
     "shortcuts": [
-      "⌘+D"
+      "\u2318+D"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -613,7 +613,7 @@
     "category": "finder-files",
     "platform": "mac",
     "shortcuts": [
-      "⌘+N"
+      "\u2318+N"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -631,7 +631,7 @@
     "category": "accessibility",
     "platform": "mac",
     "shortcuts": [
-      "⌃+⌥+⌘+8"
+      "\u2303+\u2325+\u2318+8"
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -648,8 +648,8 @@
     "category": "accessibility",
     "platform": "mac",
     "shortcuts": [
-      "⌃+⌥+⌘+,",
-      "⌃+⌥+⌘+."
+      "\u2303+\u2325+\u2318+,",
+      "\u2303+\u2325+\u2318+."
     ],
     "noEquivalent": false,
     "osVersions": [
@@ -659,5 +659,478 @@
       "display contrast"
     ],
     "tier": "advanced"
+  },
+  {
+    "canonicalId": "line-start",
+    "canonicalName": "Move to Start of Line",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2318+\u25c0"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "home key",
+      "beginning of line",
+      "jump to start of line"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "line-end",
+    "canonicalName": "Move to End of Line",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2318+\u25b6"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "end key",
+      "jump to end of line"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "doc-start",
+    "canonicalName": "Move to Start of Document",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2318+\u25b2"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "top of document",
+      "beginning of document",
+      "scroll to top"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "doc-end",
+    "canonicalName": "Move to End of Document",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2318+\u25bc"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "bottom of document",
+      "end of document",
+      "scroll to bottom"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "word-left",
+    "canonicalName": "Move One Word Left",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2325+\u25c0"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "jump word left",
+      "previous word"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "word-right",
+    "canonicalName": "Move One Word Right",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2325+\u25b6"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "jump word right",
+      "next word"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "select-to-line-start",
+    "canonicalName": "Select to Start of Line",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u21e7+\u2318+\u25c0"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "select to beginning of line"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-to-line-end",
+    "canonicalName": "Select to End of Line",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u21e7+\u2318+\u25b6"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "select to end of line"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-to-doc-start",
+    "canonicalName": "Select to Start of Document",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u21e7+\u2318+\u25b2"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "select to top of document"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-to-doc-end",
+    "canonicalName": "Select to End of Document",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u21e7+\u2318+\u25bc"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "select to bottom of document"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-word-left",
+    "canonicalName": "Select Word to the Left",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u21e7+\u2325+\u25c0"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "extend selection left",
+      "select previous word"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "select-word-right",
+    "canonicalName": "Select Word to the Right",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u21e7+\u2325+\u25b6"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "extend selection right",
+      "select next word"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "forward-delete",
+    "canonicalName": "Forward Delete (Erase Character Ahead of Cursor)",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "Fn+\u232b"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "delete key",
+      "delete forward",
+      "del key",
+      "forward delete"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "delete-word-left",
+    "canonicalName": "Delete Word to the Left",
+    "category": "text-navigation",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2325+\u232b"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "delete previous word"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "next-desktop",
+    "canonicalName": "Switch to Next Desktop",
+    "category": "virtual-desktops",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2303+\u25b6"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "next virtual desktop",
+      "next space",
+      "switch space"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "previous-desktop",
+    "canonicalName": "Switch to Previous Desktop",
+    "category": "virtual-desktops",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2303+\u25c0"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "previous virtual desktop",
+      "previous space"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "new-desktop",
+    "canonicalName": "Create New Desktop",
+    "category": "virtual-desktops",
+    "platform": "mac",
+    "shortcuts": [],
+    "noEquivalent": true,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "add virtual desktop",
+      "new space"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "zoom-in-screen",
+    "canonicalName": "Zoom In (Screen Magnifier)",
+    "category": "accessibility",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2325+\u2318+="
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "magnify screen",
+      "increase zoom",
+      "screen zoom in"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "zoom-out-screen",
+    "canonicalName": "Zoom Out (Screen Magnifier)",
+    "category": "accessibility",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2325+\u2318+-"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "decrease zoom",
+      "screen zoom out"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "rename-file",
+    "canonicalName": "Rename Selected File",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "\u23ce"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "rename item",
+      "F2 rename",
+      "enter to rename"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "open-item",
+    "canonicalName": "Open Selected File or Folder",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2318+O"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "open selected item",
+      "open file"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "quick-look",
+    "canonicalName": "Preview File (Quick Look)",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "Space"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "preview file",
+      "spacebar preview",
+      "quick look"
+    ],
+    "tier": "common"
+  },
+  {
+    "canonicalId": "go-to-folder",
+    "canonicalName": "Go to Folder by Path",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "\u21e7+\u2318+G"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "type a path",
+      "address bar",
+      "navigate by path"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "paste-and-move",
+    "canonicalName": "Move File (Cut and Paste)",
+    "category": "finder-files",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2325+\u2318+V"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "cut and paste file",
+      "move file",
+      "cut file"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "cycle-app-windows",
+    "canonicalName": "Cycle Through Windows of the Same App",
+    "category": "app-switching",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2318+`"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "switch window same app",
+      "next window same app"
+    ],
+    "tier": "advanced"
+  },
+  {
+    "canonicalId": "secondary-click",
+    "canonicalName": "Right-Click (Secondary Click)",
+    "category": "system",
+    "platform": "mac",
+    "shortcuts": [
+      "\u2303+Click"
+    ],
+    "noEquivalent": false,
+    "osVersions": [
+      "macOS 13 Ventura and later"
+    ],
+    "aliases": [
+      "right click",
+      "context menu",
+      "secondary click without mouse"
+    ],
+    "tier": "common"
   }
 ]

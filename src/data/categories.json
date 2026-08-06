@@ -38,5 +38,15 @@
     "id": "accessibility",
     "name": "Accessibility",
     "description": "Color and contrast adjustments"
+  },
+  {
+    "id": "text-navigation",
+    "name": "Text Navigation & Selection",
+    "description": "Jumping and selecting by word, line, and document"
+  },
+  {
+    "id": "virtual-desktops",
+    "name": "Virtual Desktops & Spaces",
+    "description": "Switching between and creating virtual desktops"
   }
 ]

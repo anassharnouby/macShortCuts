@@ -196,8 +196,10 @@ main {
 }
 
 .shortcut-entry__no-equivalent {
+  display: inline-block;
   color: var(--muted);
   font-style: italic;
+  padding: 0.1rem 0;
 }
 
 .shortcut-entry__meta {
